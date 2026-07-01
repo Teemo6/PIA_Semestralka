@@ -1,0 +1,6 @@
+export enum DamageStateEnum {
+  STARTED = 'STARTED',
+  PROCESSING = 'PROCESSING',
+  APPROVED = 'APPROVED',
+  REJECTED = 'REJECTED',
+}

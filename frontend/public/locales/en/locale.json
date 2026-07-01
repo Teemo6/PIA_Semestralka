@@ -1,0 +1,102 @@
+{
+  "common": {
+    "title": "Insurance Company",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "footer": "Semester work KIV/PIA-E, Štěpán Faragula 2025"
+  },
+  "signIn": {
+    "login": "Log in",
+    "logout": "Logout",
+    "register": "Register",
+    "loginGoogle": "Log in with Google",
+
+    "registerTitle": "Register",
+    "loginTitle": "Log in",
+
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "E-mail",
+    "password": "Password",
+    "passwordConfirm": "Password confirmation",
+    "isInvestigator": "Investigator",
+
+    "firstNameRequired": "First name is required",
+    "lastNameRequired": "Last name is required",
+    "validEmailRequired": "Please enter a valid email address",
+    "passwordRequired": "Password is required",
+    "passwordsDoNotMatch": "Passwords do not match",
+
+    "errLogin": "Login failed. Please check your credentials and try again.",
+
+    "logoutMsg": "Are you sure you want to log out?"
+  },
+  "navigation": {
+    "profile": "Profile",
+    "settings": "Settings",
+    "users": "Users"
+  },
+  "chat": {
+    "messagePlaceholder": "Write a message...",
+    "send": "Send",
+    "viewChat": "View",
+    "support": "Investigator support",
+    "watchingRoom": "Watching room"
+  },
+  "nav": {
+    "main": "Intro",
+    "chat": "Chat",
+    "chatInvestigator": "Investigator chat",
+    "damages": "Damages",
+    "profile": "Profile",
+    "userList": "User list",
+    "reportDamages": "Report damage"
+  },
+  "main": {
+    "title": "Welcome to Our Insurance Company",
+    "text": "We provide comprehensive insurance solutions to protect you and your loved ones. Our services include health, life, and property insurance. Trust us to be your reliable partner in safeguarding your future."
+  },
+  "damages": {
+    "id": "Damage ID",
+    "state": "Request state",
+    "insured": "Insured",
+    "impaired": "Impaired",
+    "timestamp": "Timestamp",
+    "description": "Description",
+    "location": "Location",
+    "documents": "Documents",
+
+    "stateStarted": "Started",
+    "stateProcessing": "Processing",
+    "stateApproved": "Approved",
+    "stateRejected": "Rejected",
+
+    "closeMap": "Close map",
+    "closeDocuments": "Close Documents",
+    "closeProfile": "Close profile",
+
+    "profile": "User profile",
+
+    "selectedPosition": "Selected position",
+
+    "stateDocRequested": "Requested",
+    "stateDocUploaded": "Uploaded",
+    "stateDocRevoked": "Revoked",
+    "stateDocApproved": "Approved",
+    "stateDocRejected": "Rejected"
+  },
+  "users": {
+    "id": "User ID",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "E-mail",
+    "isInvestigator": "Investigator"
+  },
+  "report": {
+    "title": "Report damage",
+    "impaired": "Impaired ID",
+    "timestamp": "Time of origin",
+    "location": "Place of origin",
+    "description": "Description"
+  }
+}

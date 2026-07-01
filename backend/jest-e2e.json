@@ -1,0 +1,18 @@
+{
+  "moduleFileExtensions": ["js", "json", "ts"],
+  "rootDir": "./",
+  "testEnvironment": "node",
+  "testRegex": ".*\\.e2e-spec\\.ts$",
+  "transform": {
+    "^.+\\.(t|j)s$": "ts-jest"
+  },
+  "moduleNameMapper": {
+    "^@user/(.*)$": "<rootDir>/src/user/$1",
+    "^@auth/(.*)$": "<rootDir>/src/auth/$1",
+    "^@config/(.*)$": "<rootDir>/src/config/$1",
+    "^@damage/(.*)$": "<rootDir>/src/damage/$1",
+    "^@document/(.*)$": "<rootDir>/src/document/$1",
+    "^@pusher/(.*)$": "<rootDir>/src/pusher/$1",
+    "^@util/(.*)$": "<rootDir>/src/util/$1"
+  }
+}

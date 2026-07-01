@@ -1,0 +1,2383 @@
+{
+	"info": {
+		"_postman_id": "d9ece483-df9a-4842-9331-fb9366d31a2d",
+		"name": "KIV/PIA-E",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "41256929"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "UNKNOWN",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 401\", function () {\r",
+									"    pm.response.to.have.status(401);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc4OTAxNDA1LTE3MDEtNGVjZC04MzAxLWRmNTQ4OGMxOGFmNCIsImlhdCI6MTczODA1Mjc3MiwiZXhwIjoxNzQwNjQ0NzcyfQ.1a89HhmYnVt0nXQxsyyK8A0gsUPunD9N8RMpqQbDqF0",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"unknown@email.com\",\r\n    \"password\": \"123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/auth/login",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Jane Doe",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc4OTAxNDA1LTE3MDEtNGVjZC04MzAxLWRmNTQ4OGMxOGFmNCIsImlhdCI6MTczODA1Mjc3MiwiZXhwIjoxNzQwNjQ0NzcyfQ.1a89HhmYnVt0nXQxsyyK8A0gsUPunD9N8RMpqQbDqF0",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"jane@doe.com\",\r\n    \"password\": \"123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/auth/login",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Alice Smith",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQwMTdlZmQ4LTNmYTMtNDY2Yi05NjA1LTlhMjQxOGFhMmZmYiIsImlhdCI6MTczODA1Mjc1OCwiZXhwIjoxNzQwNjQ0NzU4fQ.QNp6aBr3yr6mWMCHDCQAoZD6YCOIHYKfDwuM9By3CoE",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"alice@smith.com\",\r\n    \"password\": \"123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/auth/login",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "John Doe",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQyMzFhNGM1LTYwYWItNDEwNS1hNWM5LTYyZjJjM2ZjMWJmNCIsImlhdCI6MTczODA1Mjc0OCwiZXhwIjoxNzQwNjQ0NzQ4fQ.bHPMRqWFdhjlb03f_urOxFcTPKdwxvnoJHrkk9mTk5I",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"john@doe.com\",\r\n    \"password\": \"123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/auth/login",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Bob Smith",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjUwODExZDJmLTYxOGEtNDVhMi04OTQxLTg2ODk4NzJmNDdjMSIsImlhdCI6MTczODA1MjczMywiZXhwIjoxNzQwNjQ0NzMzfQ.okNlu1LuX2mGRX9scvBrpmcfPDTcQOgx593I3oFprow",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"bob@smith.com\",\r\n    \"password\": \"123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/auth/login",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Investigator Doe",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"investigator@doe.com\",\r\n    \"password\": \"123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/auth/login",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Investigator Smith",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJmNWMzOWNmLTA0NjAtNGFjOS1iNWRhLWU2NTIyNjQ1MDE3MyIsImlhdCI6MTczODA1MjcxMCwiZXhwIjoxNzQwNjQ0NzEwfQ.taa0DPdTLtjfmMP5uRKFgc-KOg_HXpBHVTlLRUV1n10",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"investigator@smith.com\",\r\n    \"password\": \"123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/auth/login",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Users",
+			"item": [
+				{
+					"name": "Register user",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									""
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"firstName\": \"New\",\r\n  \"lastName\": \"Doe\",\r\n  \"email\": \"new@doe.com\",\r\n  \"password\": \"123\",\r\n  \"isInvestigator\": false\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/users",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ANONYMOUS - get",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 401\", function () {\r",
+									"    pm.response.to.have.status(401);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:3000/v1/users",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ANONYMOUS - get one",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 401\", function () {\r",
+									"    pm.response.to.have.status(401);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:3000/v1/users/78901405-1701-4ecd-8301-df5488c18af4",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"users",
+								"78901405-1701-4ecd-8301-df5488c18af4"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "INSURED - get",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQyMzFhNGM1LTYwYWItNDEwNS1hNWM5LTYyZjJjM2ZjMWJmNCIsImlhdCI6MTczODA1Mjc0OCwiZXhwIjoxNzQwNjQ0NzQ4fQ.bHPMRqWFdhjlb03f_urOxFcTPKdwxvnoJHrkk9mTk5I",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:3000/v1/users",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "INSURED - get one",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQyMzFhNGM1LTYwYWItNDEwNS1hNWM5LTYyZjJjM2ZjMWJmNCIsImlhdCI6MTczODA1Mjc0OCwiZXhwIjoxNzQwNjQ0NzQ4fQ.bHPMRqWFdhjlb03f_urOxFcTPKdwxvnoJHrkk9mTk5I",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:3000/v1/users/78901405-1701-4ecd-8301-df5488c18af4",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"users",
+								"78901405-1701-4ecd-8301-df5488c18af4"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "INSURED - get me",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQyMzFhNGM1LTYwYWItNDEwNS1hNWM5LTYyZjJjM2ZjMWJmNCIsImlhdCI6MTczODA1Mjc0OCwiZXhwIjoxNzQwNjQ0NzQ4fQ.bHPMRqWFdhjlb03f_urOxFcTPKdwxvnoJHrkk9mTk5I",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:3000/v1/users/me",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"users",
+								"me"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "INVESTIGATOR - get",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:3000/v1/users",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "INVESTIGATOR - get one",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:3000/v1/users/78901405-1701-4ecd-8301-df5488c18af4",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"users",
+								"78901405-1701-4ecd-8301-df5488c18af4"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "INVESTIGATOR - get me",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:3000/v1/users/me",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"users",
+								"me"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Damage",
+			"item": [
+				{
+					"name": "ANONYMOUS",
+					"item": [
+						{
+							"name": "ANONYMOUS - get one",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages/4f7d77e2-5ace-4031-ab2e-37c87ed2c259",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"4f7d77e2-5ace-4031-ab2e-37c87ed2c259"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "ANONYMOUS - get",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "ANONYMOUS - get resolved",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages?filter=resolved",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages"
+									],
+									"query": [
+										{
+											"key": "filter",
+											"value": "resolved"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "ANONYMOUS - get unresolved",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages?filter=unresolved",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages"
+									],
+									"query": [
+										{
+											"key": "filter",
+											"value": "unresolved"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "INSURED",
+					"item": [
+						{
+							"name": "INSURED - get one their",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQyMzFhNGM1LTYwYWItNDEwNS1hNWM5LTYyZjJjM2ZjMWJmNCIsImlhdCI6MTczODA1Mjc0OCwiZXhwIjoxNzQwNjQ0NzQ4fQ.bHPMRqWFdhjlb03f_urOxFcTPKdwxvnoJHrkk9mTk5I",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages/4f7d77e2-5ace-4031-ab2e-37c87ed2c259",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"4f7d77e2-5ace-4031-ab2e-37c87ed2c259"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INSURED - get one not their",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQyMzFhNGM1LTYwYWItNDEwNS1hNWM5LTYyZjJjM2ZjMWJmNCIsImlhdCI6MTczODA1Mjc0OCwiZXhwIjoxNzQwNjQ0NzQ4fQ.bHPMRqWFdhjlb03f_urOxFcTPKdwxvnoJHrkk9mTk5I",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages/f9a0e97e-0579-4ddc-9321-f4f337fcbfdd",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"f9a0e97e-0579-4ddc-9321-f4f337fcbfdd"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INSURED - get",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQyMzFhNGM1LTYwYWItNDEwNS1hNWM5LTYyZjJjM2ZjMWJmNCIsImlhdCI6MTczODA1Mjc0OCwiZXhwIjoxNzQwNjQ0NzQ4fQ.bHPMRqWFdhjlb03f_urOxFcTPKdwxvnoJHrkk9mTk5I",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INSURED - get resolved",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQyMzFhNGM1LTYwYWItNDEwNS1hNWM5LTYyZjJjM2ZjMWJmNCIsImlhdCI6MTczODA1Mjc0OCwiZXhwIjoxNzQwNjQ0NzQ4fQ.bHPMRqWFdhjlb03f_urOxFcTPKdwxvnoJHrkk9mTk5I",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages?filter=resolved",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages"
+									],
+									"query": [
+										{
+											"key": "filter",
+											"value": "resolved"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INSURED - get unresolved",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQyMzFhNGM1LTYwYWItNDEwNS1hNWM5LTYyZjJjM2ZjMWJmNCIsImlhdCI6MTczODA1Mjc0OCwiZXhwIjoxNzQwNjQ0NzQ4fQ.bHPMRqWFdhjlb03f_urOxFcTPKdwxvnoJHrkk9mTk5I",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages?filter=unresolved",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages"
+									],
+									"query": [
+										{
+											"key": "filter",
+											"value": "unresolved"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INSURED - update started",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQyMzFhNGM1LTYwYWItNDEwNS1hNWM5LTYyZjJjM2ZjMWJmNCIsImlhdCI6MTczODA4MjMzNywiZXhwIjoxNzQwNjc0MzM3fQ.aUAxt9f8wCJwoJYa7oMVzP7bDRQwF6IzMAMTRWMi0zo",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"timestamp\": \"2024-10-10T12:00:00.000Z\",\r\n  \"location\": \"Point(37.7749 -122.4194)\",\r\n  \"description\": \"Insured new desc\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "localhost:3000/v1/damages/84ee298d-4bf3-483b-841c-869c92d56082",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"84ee298d-4bf3-483b-841c-869c92d56082"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INSURED - update processing Copy",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 403\", function () {\r",
+											"    pm.response.to.have.status(403);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQyMzFhNGM1LTYwYWItNDEwNS1hNWM5LTYyZjJjM2ZjMWJmNCIsImlhdCI6MTczODA4MjMzNywiZXhwIjoxNzQwNjc0MzM3fQ.aUAxt9f8wCJwoJYa7oMVzP7bDRQwF6IzMAMTRWMi0zo",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"timestamp\": \"2024-10-10T12:00:00.000Z\",\r\n  \"location\": \"Point(37.7749 -122.4194)\",\r\n  \"description\": \"Investigator new desc\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "localhost:3000/v1/damages/4f7d77e2-5ace-4031-ab2e-37c87ed2c259",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"4f7d77e2-5ace-4031-ab2e-37c87ed2c259"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "IMPAIRED",
+					"item": [
+						{
+							"name": "IMPAIRED - get one not their",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc4OTAxNDA1LTE3MDEtNGVjZC04MzAxLWRmNTQ4OGMxOGFmNCIsImlhdCI6MTczODA1Mjc3MiwiZXhwIjoxNzQwNjQ0NzcyfQ.1a89HhmYnVt0nXQxsyyK8A0gsUPunD9N8RMpqQbDqF0",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages/da066343-d5e7-40cb-b597-3b58a9de65e9",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"da066343-d5e7-40cb-b597-3b58a9de65e9"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "IMPAIRED - get",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc4OTAxNDA1LTE3MDEtNGVjZC04MzAxLWRmNTQ4OGMxOGFmNCIsImlhdCI6MTczODA1Mjc3MiwiZXhwIjoxNzQwNjQ0NzcyfQ.1a89HhmYnVt0nXQxsyyK8A0gsUPunD9N8RMpqQbDqF0",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "IMPAIRED - get resolved",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc4OTAxNDA1LTE3MDEtNGVjZC04MzAxLWRmNTQ4OGMxOGFmNCIsImlhdCI6MTczODA1Mjc3MiwiZXhwIjoxNzQwNjQ0NzcyfQ.1a89HhmYnVt0nXQxsyyK8A0gsUPunD9N8RMpqQbDqF0",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages?filter=resolved",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages"
+									],
+									"query": [
+										{
+											"key": "filter",
+											"value": "resolved"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "IMPAIRED - get unresolved",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc4OTAxNDA1LTE3MDEtNGVjZC04MzAxLWRmNTQ4OGMxOGFmNCIsImlhdCI6MTczODA1Mjc3MiwiZXhwIjoxNzQwNjQ0NzcyfQ.1a89HhmYnVt0nXQxsyyK8A0gsUPunD9N8RMpqQbDqF0",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages?filter=unresolved",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages"
+									],
+									"query": [
+										{
+											"key": "filter",
+											"value": "unresolved"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "INVESTIGATOR",
+					"item": [
+						{
+							"name": "INVESTIGATOR - get one",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages/da066343-d5e7-40cb-b597-3b58a9de65e9",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"da066343-d5e7-40cb-b597-3b58a9de65e9"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INVESTIGATOR - get",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INVESTIGATOR - get resolved",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages?filter=resolved",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages"
+									],
+									"query": [
+										{
+											"key": "filter",
+											"value": "resolved"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INVESTIGATOR - get unresolved",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "localhost:3000/v1/damages?filter=unresolved",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages"
+									],
+									"query": [
+										{
+											"key": "filter",
+											"value": "unresolved"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INVESTIGATOR - update processing",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"timestamp\": \"2024-10-10T12:00:00.000Z\",\r\n  \"location\": \"Point(37.7749 -122.4194)\",\r\n  \"description\": \"Investigator new desc\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "localhost:3000/v1/damages/4f7d77e2-5ace-4031-ab2e-37c87ed2c259",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"4f7d77e2-5ace-4031-ab2e-37c87ed2c259"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INVESTIGATOR - update started",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 403\", function () {\r",
+											"    pm.response.to.have.status(403);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"timestamp\": \"2024-10-10T12:00:00.000Z\",\r\n  \"location\": \"Point(37.7749 -122.4194)\",\r\n  \"description\": \"Investigator new desc\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "localhost:3000/v1/damages/84ee298d-4bf3-483b-841c-869c92d56082",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"84ee298d-4bf3-483b-841c-869c92d56082"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INVESTIGATOR - update resolved",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 403\", function () {\r",
+											"    pm.response.to.have.status(403);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"timestamp\": \"2024-10-10T12:00:00.000Z\",\r\n  \"location\": \"Point(37.7749 -122.4194)\",\r\n  \"description\": \"Investigator new desc\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "localhost:3000/v1/damages/f9a0e97e-0579-4ddc-9321-f4f337fcbfdd",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"f9a0e97e-0579-4ddc-9321-f4f337fcbfdd"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INVESTIGATOR - process",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"state\": \"PROCESSING\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "localhost:3000/v1/damages/84ee298d-4bf3-483b-841c-869c92d56082",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"84ee298d-4bf3-483b-841c-869c92d56082"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INVESTIGATOR - accept",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"state\": \"APPROVED\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "localhost:3000/v1/damages/4f7d77e2-5ace-4031-ab2e-37c87ed2c259",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"4f7d77e2-5ace-4031-ab2e-37c87ed2c259"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INVESTIGATOR - reject",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"state\": \"REJECTED\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "localhost:3000/v1/damages/4f7d77e2-5ace-4031-ab2e-37c87ed2c259",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"4f7d77e2-5ace-4031-ab2e-37c87ed2c259"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "INVESTIGATOR - accept open document",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"Status code is 403\", function () {\r",
+											"    pm.response.to.have.status(403);\r",
+											"});"
+										],
+										"type": "text/javascript",
+										"packages": {}
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"state\": \"APPROVED\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "localhost:3000/v1/damages/da066343-d5e7-40cb-b597-3b58a9de65e9",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"v1",
+										"damages",
+										"da066343-d5e7-40cb-b597-3b58a9de65e9"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "INSURED - post",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 201\", function () {\r",
+									"    pm.response.to.have.status(201);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQyMzFhNGM1LTYwYWItNDEwNS1hNWM5LTYyZjJjM2ZjMWJmNCIsImlhdCI6MTczODA1Mjc0OCwiZXhwIjoxNzQwNjQ0NzQ4fQ.bHPMRqWFdhjlb03f_urOxFcTPKdwxvnoJHrkk9mTk5I",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"impairedId\": \"78901405-1701-4ecd-8301-df5488c18af4\",\r\n  \"timestamp\": \"2024-10-12T12:45:00Z\",\r\n  \"location\": \"Point(51.1657 10.4515)\",\r\n  \"description\": \"Another car accident at intersection.\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/damages",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"damages"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Document",
+			"item": [
+				{
+					"name": "INVESTIGATOR - require (ID)",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 201\", function () {\r",
+									"    pm.response.to.have.status(201);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n      \"damageId\": \"da066343-d5e7-40cb-b597-3b58a9de65e9\",\r\n      \"belongsToImpaired\": true\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/documents",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"documents"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "INVESTIGATOR - require (ID + desc)",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Status code is 201\", function () {\r",
+									"    pm.response.to.have.status(201);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"damageId\": \"da066343-d5e7-40cb-b597-3b58a9de65e9\",\r\n  \"description\": \"Upload this document\",\r\n  \"belongsToImpaired\": true\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/documents",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"documents"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "INSURED - upload",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQyMzFhNGM1LTYwYWItNDEwNS1hNWM5LTYyZjJjM2ZjMWJmNCIsImlhdCI6MTczODA1Mjc0OCwiZXhwIjoxNzQwNjQ0NzQ4fQ.bHPMRqWFdhjlb03f_urOxFcTPKdwxvnoJHrkk9mTk5I",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"description\": \"Insured updated this document.\",\r\n    \"data\": {\r\n        \"type\": \"Buffer\",\r\n        \"data\": [\r\n                85,\r\n                50,\r\n                57,\r\n                116,\r\n                90,\r\n                83,\r\n                66,\r\n                105,\r\n                97,\r\n                87,\r\n                57,\r\n                115,\r\n                89,\r\n                87,\r\n                53,\r\n                107,\r\n                73,\r\n                71,\r\n                78,\r\n                118,\r\n                98,\r\n                110,\r\n                82,\r\n                108,\r\n                98,\r\n                110,\r\n                81,\r\n                103,\r\n                97,\r\n                87,\r\n                53,\r\n                109,\r\n                98,\r\n                51,\r\n                74,\r\n                116,\r\n                89,\r\n                88,\r\n                82,\r\n                112,\r\n                98,\r\n                50,\r\n                52,\r\n                61\r\n            ]\r\n    }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/documents/8d62aa28-6251-425e-a574-30585c746892",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"documents",
+								"8d62aa28-6251-425e-a574-30585c746892"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "IMPAIRED - upload",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc4OTAxNDA1LTE3MDEtNGVjZC04MzAxLWRmNTQ4OGMxOGFmNCIsImlhdCI6MTczODA1Mjc3MiwiZXhwIjoxNzQwNjQ0NzcyfQ.1a89HhmYnVt0nXQxsyyK8A0gsUPunD9N8RMpqQbDqF0",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"description\": \"Impaired updated this document.\",\r\n    \"data\": {\r\n        \"type\": \"Buffer\",\r\n        \"data\": [\r\n                85,\r\n                50,\r\n                57,\r\n                116,\r\n                90,\r\n                83,\r\n                66,\r\n                105,\r\n                97,\r\n                87,\r\n                57,\r\n                115,\r\n                89,\r\n                87,\r\n                53,\r\n                107,\r\n                73,\r\n                71,\r\n                78,\r\n                118,\r\n                98,\r\n                110,\r\n                82,\r\n                108,\r\n                98,\r\n                110,\r\n                81,\r\n                103,\r\n                97,\r\n                87,\r\n                53,\r\n                109,\r\n                98,\r\n                51,\r\n                74,\r\n                116,\r\n                89,\r\n                88,\r\n                82,\r\n                112,\r\n                98,\r\n                50,\r\n                52,\r\n                61\r\n            ]\r\n    }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/documents/4026572b-9156-4bff-b5ea-e64efe18ecd4",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"documents",
+								"4026572b-9156-4bff-b5ea-e64efe18ecd4"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "INVESTIGATOR - revoke",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"state\": \"REVOKED\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/documents/8d62aa28-6251-425e-a574-30585c746892",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"documents",
+								"8d62aa28-6251-425e-a574-30585c746892"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "INVESTIGATOR - accept",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"state\": \"APPROVED\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/documents/8d62aa28-6251-425e-a574-30585c746892",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"documents",
+								"8d62aa28-6251-425e-a574-30585c746892"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "INVESTIGATOR - reject",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjUwZTcxLTY3NTAtNDViYS04MTczLWYzY2ZlMjk3OTlhYSIsImlhdCI6MTczODA1MjcyMywiZXhwIjoxNzQwNjQ0NzIzfQ.Q2kOYwGhyT1Xmo_zoAvX4oUKPjUKESzlzbXeABl9Nhs",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"state\": \"REJECTED\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/v1/documents/7c76f30c-8d46-4769-aa31-8ea5c979edda",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"v1",
+								"documents",
+								"7c76f30c-8d46-4769-aa31-8ea5c979edda"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

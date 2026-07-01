@@ -1,0 +1,102 @@
+{
+  "common": {
+    "title": "Pojišťovna",
+    "submit": "Odeslat",
+    "cancel": "Zrušit",
+    "footer": "Semestrální práce KIV/PIA-E, Štěpán Faragula 2025"
+  },
+  "signIn": {
+    "login": "Přihlásit",
+    "logout": "Odhlásit",
+    "register": "Registrovat",
+    "loginGoogle": "Přihlásit přes Google",
+
+    "registerTitle": "Registrace",
+    "loginTitle": "Přihlášení",
+
+    "firstName": "Křestní jméno",
+    "lastName": "Příjmení",
+    "email": "E-mail",
+    "password": "Heslo",
+    "passwordConfirm": "Potvrzení hesla",
+    "isInvestigator": "Vyšetřovatel",
+
+    "firstNameRequired": "Jméno je povinné",
+    "lastNameRequired": "Příjmení je povinné",
+    "validEmailRequired": "Zadejte platnou e-mailovou adresu",
+    "passwordRequired": "Heslo je povinné",
+    "passwordsDoNotMatch": "Hesla se neshodují",
+
+    "errLogin": "Přihlášení selhalo. Zkontrolujte údaje a zkuste to znovu.",
+
+    "logoutMsg": "Opravdu se chcete odhlásit?"
+  },
+  "navigation": {
+    "profile": "Profil",
+    "settings": "Nastavení",
+    "users": "Uživatelé"
+  },
+  "chat": {
+    "messagePlaceholder": "Napište zprávu...",
+    "send": "Odeslat",
+    "viewChat": "Zobrazit",
+    "support": "Podpora vyšetřovatelů",
+    "watchingRoom": "Pozorovatelna"
+  },
+  "nav": {
+    "main": "Úvod",
+    "chat": "Chat",
+    "chatInvestigator": "Chat pro vyšetřovatele",
+    "damages": "Škody",
+    "profile": "Profil",
+    "userList": "Seznam uživatelů",
+    "reportDamages": "Nahlásit škodu"
+  },
+  "main": {
+    "title": "Vítejte u naší pojišťovny",
+    "text": "Nabízíme komplexní pojišťovací řešení, která vás a vaše blízké chrání. Naše služby zahrnují zdravotní, životní a majetkové pojištění. Důvěřujte nám jako spolehlivému partnerovi při ochraně vaší budoucnosti."
+  },
+  "damages": {
+    "id": "ID škody",
+    "state": "Stav žádosti",
+    "insured": "Pojištěný",
+    "impaired": "Poškozený",
+    "timestamp": "Čas vzniku",
+    "description": "Popis",
+    "location": "Místo",
+    "documents": "Dokumenty",
+
+    "stateStarted": "Nahlášená",
+    "stateProcessing": "Zpracovává se",
+    "stateApproved": "Přijatá",
+    "stateRejected": "Odmítnutá",
+
+    "closeMap": "Zavřít mapu",
+    "closeDocuments": "Zavřít dokumenty",
+    "closeProfile": "Zavřít profil",
+
+    "profile": "Profil uživatele",
+
+    "selectedPosition": "Vybraná pozice",
+
+    "stateDocRequested": "Požadovaný",
+    "stateDocUploaded": "Nahraný",
+    "stateDocRevoked": "Vrácený",
+    "stateDocApproved": "Přijatý",
+    "stateDocRejected": "Odmítnutý"
+  },
+  "users": {
+    "id": "ID uživatele",
+    "firstName": "Křestní jméno",
+    "lastName": "Příjmení",
+    "email": "E-mail",
+    "isInvestigator": "Vyšetřovatel"
+  },
+  "report": {
+    "title": "Nahlásit škodu",
+    "impaired": "ID poškozeného",
+    "timestamp": "Čas vzniku",
+    "location": "Místo vzniku",
+    "description": "Popis"
+  }
+}

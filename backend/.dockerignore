@@ -1,0 +1,35 @@
+# Docker
+Dockerfile.backend
+.dockerignore
+
+# Git
+.git
+.gitignore
+
+# Modules and build
+node_modules
+dist
+build
+
+# Logs
+*.log
+*.tmp
+*.temp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# dotenv environment variable files
+../.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# editor files
+.vscode
+.idea
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json

@@ -1,0 +1,63 @@
+services:
+  insurance_api:
+    container_name: ${BACKEND_HOST}
+    env_file:
+      - .env
+    depends_on:
+      - ${DB_HOST}
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.backend
+    ports:
+      - ${BACKEND_PORT}:${BACKEND_PORT}
+    volumes:
+      - ./backend/src:/usr/src/app/src
+      - ./backend/test:/usr/src/app/test
+    restart: unless-stopped
+    networks:
+      - pia-app
+
+  mysql_db:
+    image: mysql:latest
+    container_name: ${DB_HOST}
+    env_file:
+      - .env
+    ports:
+      - ${DB_PORT}:${DB_PORT}
+    environment:
+      MYSQL_TCP_PORT: ${DB_PORT}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${DB_DATABASE}
+      MYSQL_USER: ${DB_USERNAME}
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+      TZ: ${DB_TZ}
+    restart: unless-stopped
+    networks:
+      - pia-app
+    volumes:
+      - pia-mysql:/var/lib/mysql
+      - ./backend/import/seed.sql:/docker-entrypoint-initdb.d/seed.sql:ro
+
+  insurance_frontend:
+    container_name: ${FRONTEND_HOST}
+    env_file:
+      - .env
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.frontend
+    ports:
+      - ${FRONTEND_PORT}:${FRONTEND_PORT}
+    volumes:
+      - ./frontend/src:/usr/src/app/src
+      - ./frontend/public:/usr/src/app/public
+    restart: unless-stopped
+    networks:
+      - pia-app
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+
+networks:
+  pia-app:
+
+volumes:
+  pia-mysql:
